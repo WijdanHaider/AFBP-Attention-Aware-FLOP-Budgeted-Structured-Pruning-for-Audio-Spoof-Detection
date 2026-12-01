@@ -92,7 +92,6 @@ The authors still need to select a distribution license and add final publicatio
 - [experiments/validate_global_attention_afbp.py](experiments/validate_global_attention_afbp.py)
 - [experiments/validate_global_snip_l1.py](experiments/validate_global_snip_l1.py)
 - [experiments/validate_matched_global_ablation.py](experiments/validate_matched_global_ablation.py)
-- [LICENSE.md](LICENSE.md)
 - [measurements/latency/checkpoint_summary.csv](measurements/latency/checkpoint_summary.csv)
 - [measurements/provenance.json](measurements/provenance.json)
 - [measurements/README.md](measurements/README.md)
