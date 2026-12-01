@@ -148,13 +148,13 @@ These lightweight checks do not establish training accuracy or GPU compatibility
 Some additional tests require the installed ML dependencies. The paper's full
 training and hardware measurements must be run on the target machine.
 
-## Citation and licensing
+## Citation
 
-Please cite the accompanying paper, **Attention-Aware FLOP-Budgeted Structured
+Please cite the accompanying paper, **AFBP: Attention-Aware FLOP-Budgeted Structured
 Pruning for Audio Spoof Detection**. The citation metadata will be updated with
 the final publication details. See [CITATION.cff](CITATION.cff).
 
-See [LICENSE.md](LICENSE.md) for the current licensing status. The implementation
+The implementation
 uses [PyTorch](https://pytorch.org/),
 [torchvision](https://github.com/pytorch/vision),
 [Torch-Pruning](https://github.com/VainF/Torch-Pruning), and
