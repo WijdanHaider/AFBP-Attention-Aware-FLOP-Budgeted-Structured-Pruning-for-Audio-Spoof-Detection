@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying AFBP paper. Bibliographic details will be updated after publication."
+type: software
+authors:
+  - family-names: Haider
+    given-names: M. Wijdan
+  - family-names: Rehman
+    given-names: Sarmad
+  - family-names: Ali
+    given-names: Anoosha
+  - family-names: Javed
+    given-names: Ali
+  - family-names: Dawood
+    given-names: Hussain
+title: "AFBP: Attention-Aware FLOP-Budgeted Structured Pruning for Audio Spoof Detection"
+version: "1.3.0"
+date-released: "2026-12-01"
+abstract: "Research code for structured pruning of an EfficientNetV2-S audio spoof detector with utterance-level attention pooling."
