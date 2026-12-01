@@ -1,0 +1,32 @@
+# Public experiment catalogue. The root run_experiment.py exposes the common stages.
+# The final paper method is the only proposed method.
+proposed:
+  label: AFBP
+  method: matched_flop_global_attention_afbp
+  gradient_weight: 0.60
+  variance_weight: 0.40
+  target_flop_reduction: 0.3788588162772679
+  flop_tolerance: 0.005
+  retention_fraction: 0.25
+  minimum_channels: 8
+main_seeds: [42, 123, 2024, 777, 2025]
+references: [dense_attention, dense_continuation_25_epochs]
+internal_ablations:
+  fixed_unweighted: afbp
+  fixed_attention_weighted: attention_afbp
+  global_unweighted: global_afbp
+  uniform_moments: '1/M_u; detector attention stays learned'
+external_pruning_controls:
+  fixed_l1: l1norm
+  global_l1: global_l1norm
+  fixed_snip: snip
+  global_snip: global_snip
+  fixed_taylor: taylor
+external_architecture: released_aasist_l
+sensitivity:
+  seed: 123
+  score_weights: [[1.0, 0.0], [0.0, 1.0], [0.5, 0.5]]
+  retention_fractions: [0.125, 0.50]
+  natural_calibration_sizes: [160, 640, 1280]
+  balanced_calibration: {genuine: 320, spoof: 320}
+compression_targets: [0.20, 0.3788588162772679, 0.50]

@@ -1,0 +1,22 @@
+base_config: '../revision/machine.yaml'
+output_root: '../outputs/reports'
+work_root: '../work/codecs'
+aasist_root: '../vendor/aasist'
+audio_roots:
+  eval: '../data/LA/ASVspoof2019_LA_eval/flac'
+  dev: '../data/LA/ASVspoof2019_LA_dev/flac'
+existing_evaluation_roots: []
+ffmpeg: ffmpeg
+ffprobe: ffprobe
+budget_hours: 24
+analysis_reserve_seconds: 600
+estimate_safety_factor: 1.5
+sampling_seed: 20261125
+pilot_utterances: 24
+evaluation_batch_size: 32
+aasist_batch_size: 24
+cpu_threads: 8
+benchmark_warmups: 5
+benchmark_repetitions: 3
+bootstrap_repetitions: 200
+extra_models: []
