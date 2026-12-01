@@ -1,0 +1,1447 @@
+{
+  "archives": [
+    {
+      "name": "AFBP_Benchmarks_20261128_114952.zip",
+      "sha256": "f4df33b77891c66bdadc581e807ed30073f25a3181c54b98ed8ae5b9a69a5d45"
+    },
+    {
+      "name": "AFBP_Checked_Results_20261128_095705.zip",
+      "sha256": "1f34814c4c7bb3a1a9cc8b7bc925fb9ceb7a40d277467c4d686f254cad01e656"
+    },
+    {
+      "name": "widths_export.zip",
+      "sha256": "47ee1f9446fd1c9fe0b16dac222c7b743c835ea82c5856fe185dd6da6aa9087d"
+    }
+  ],
+  "entries": [
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed123_cpu/report.json",
+      "sha256": "68e5ff414a5f5d7cfc155544687a575aea014a7caf9406f32c9990c0ab889980"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed123_cuda_0/report.json",
+      "sha256": "c8f5e742313cf2e463e811aaebbafb5845e1e8f21394b7060f11855e57eed322"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed2024_cpu/report.json",
+      "sha256": "a7aec9ec6e24b66712fb45ac61eea8d82d80a64467c464c179bcb5e6fa195f99"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed2024_cuda_0/report.json",
+      "sha256": "1989faf859dd48f255c2f2d21f2dbee3ae8ad55802c6e32aeaad5cae0e51040b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed2025_cpu/report.json",
+      "sha256": "de11be4eb177345b68993dfa245182ac5de147fedf304c9ffb2ddf1a6b41167b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed2025_cuda_0/report.json",
+      "sha256": "f62092678d03f54aa76739f356eef346057ef380f6200ed87be8cdb30e642b61"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed42_cpu/report.json",
+      "sha256": "0175100fdb7e6ecc5a4ba23625e7f0e4768a7946a169534574a587e8adab5ce8"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed42_cuda_0/report.json",
+      "sha256": "79329b83b1f8f874020519d7dde0222e29c8ace33ebd2146d8bef2b7274f61e0"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed777_cpu/report.json",
+      "sha256": "17de2879afd58beedce8c28d20b56366da2058d3b9154c9653a9c1e557a71550"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_afbp_seed777_cuda_0/report.json",
+      "sha256": "f1476fc5d19ba49558a040d3ae9ab525bf6c1671e18d41ab9f1116fe14a3f4d4"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed123_cpu/report.json",
+      "sha256": "fb7779888df10149b48a94493a3a6041fe9a640476338a24a8e30dbe3f5d7450"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed123_cuda_0/report.json",
+      "sha256": "b36441e29c414b66d828b1195e8a6459f631e298cb03538833d378b3f555cda6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed2024_cpu/report.json",
+      "sha256": "1b3c9095f40d69a1c4396246670a3a44fe007da59d2cca724dc8aa3315ba43be"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed2024_cuda_0/report.json",
+      "sha256": "81ccf13c22386ef09014c04e801876762474eb42e2d149dbb7fb3a80e5b712b9"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed2025_cpu/report.json",
+      "sha256": "5af6aba55e6c92ff2f788a4a53433cd5386b7cce7d1fbd481d30ab47203b5c0b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed2025_cuda_0/report.json",
+      "sha256": "d563cfa7ca0981fe5fcf28fb5e1da2347bb059c226ccfea218896cb05d847d2e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed42_cpu/report.json",
+      "sha256": "725b7b4ec7a566e5bd6c9b620f75b769da1019670615f8a282c1aa6f4bd870a0"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed42_cuda_0/report.json",
+      "sha256": "2bc6cd7d44030e05caf246a6cfb936fb1eceeae253dd633e802a301965bbdec7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed777_cpu/report.json",
+      "sha256": "c991e87dccec65182f4d0764a3e87b9e88597517f10ead36ba7f4baa10fdd506"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_attention_afbp_seed777_cuda_0/report.json",
+      "sha256": "b053cfaeb6f137bf5cddd87dacbe32756d2936c7ab1ee5782bcf2b3bf4e99dd7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed123_cpu/report.json",
+      "sha256": "d5ff5a5f13ca229db3ca3bd4c4c79aa882a764baf00394aa0d3f92f2164489d0"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed123_cuda_0/report.json",
+      "sha256": "dad45f7a494f88f49353a1673ec14eaeecdef8af104f17f8d73ae483a0e473b9"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed2024_cpu/report.json",
+      "sha256": "58db2587d8034953b25476e124b06bb9409f269f986f4f8d3a5c15575b40d0f2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed2024_cuda_0/report.json",
+      "sha256": "de8e2d8fb199b1718a6bf6f75024909171e7ee676b3b8d5819ce68e4a87ea2e8"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed2025_cpu/report.json",
+      "sha256": "ed73b27c5a289a430ded3be20609ee826bc999544c42b5683f81c430d7cd563c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed2025_cuda_0/report.json",
+      "sha256": "689c379c1373be8a3ea0c57ef7f9cf943176e10df3036f16b3bca49f4e5d927d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed42_cpu/report.json",
+      "sha256": "19a8261ff08fc589b0ce2e1d83245446cec740062ff63f7d3bccc1bee1e65ffc"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed42_cuda_0/report.json",
+      "sha256": "692ab46317476f086418d50b477bdbf8c0198da1b1cc85ecc7bafb6bbc76e0a3"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed777_cpu/report.json",
+      "sha256": "fb8503d0208e7065fd1813fcbc30ed1f43616170f8ae506c4dc77c0ffbc7c517"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget20_seed777_cuda_0/report.json",
+      "sha256": "4e880c7cd2fe8502730cc7db96e434d4c88688e695f8a2502ebae75449f7f69c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed123_cpu/report.json",
+      "sha256": "71a1598fb3dd5dda66515d0f2f410c9807b2f15971aa1e8fce5b90d94a329322"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed123_cuda_0/report.json",
+      "sha256": "6c94123ed9cc9e20a13e7d125272101a0a956ee7b067b0b9a405f74dd0989fcc"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed2024_cpu/report.json",
+      "sha256": "14d24fbdf3a270ba8c8a447dcab728f14ebcd1b59c8f8e906b436f36dc233282"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed2024_cuda_0/report.json",
+      "sha256": "aad9146b2f61bd438b067276d91b0c30bf3e247e959c60ae3bc0cfd8774c83a0"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed2025_cpu/report.json",
+      "sha256": "55ad60e9f5a38177f41c56a6127b7fd8724fc6854781ffc0cc5ce19a71941cb3"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed2025_cuda_0/report.json",
+      "sha256": "e6c37696b1a4f5a3bfa95afc12c0c68b9e065ddda73999b90313d9ef7ea470b2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed42_cpu/report.json",
+      "sha256": "4c2aad842747a4638dc4c81de164a93e0685a2f01b7b10f37c2eae94bcf543aa"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed42_cuda_0/report.json",
+      "sha256": "1f61ce7a90aa476bfe9680f7d59031c5567aa4eb8f762e731ca58480305c53e6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed777_cpu/report.json",
+      "sha256": "0f81e62d718bb6b150acd1a5de693cb1e5bcaaceef3f962c24a4c13d2044b861"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_budget50_seed777_cuda_0/report.json",
+      "sha256": "50075c94e99d1e8dfd1ac404ef253579dc3387cb39da46691eb071431ad032e9"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed123_cpu/report.json",
+      "sha256": "a339b0b6472bd8daabdaef1a2001f8f840609abe623cea32b37ab61bec59dcb6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed123_cuda_0/report.json",
+      "sha256": "ce80d1dd387f74dea8711c8dc76a14fabcd1e6ca8867f991a1cc4c37c47c81d8"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed2024_cpu/report.json",
+      "sha256": "c3036689a867dcb1d7dbf711ed70c2ebf8e88610c4392a51fb24acf2c2c0ce08"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed2024_cuda_0/report.json",
+      "sha256": "7c93d91e72b774478005030ef8c71a5f02d35fba7eceeacfa0875ea557ea444d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed2025_cpu/report.json",
+      "sha256": "b22f6b1059bb7b3a1584d3b192fbe8f83c5ba03cfa67c55d23db76a364cb8266"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed2025_cuda_0/report.json",
+      "sha256": "7d7f3094fa9377b0b1ce03f960b6c6cd5a0bec7f60cef9bbde919680423997a6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed42_cpu/report.json",
+      "sha256": "9c6596932aae11d7d3604afedcde689d5e81fc947f4ff85a7bf33446bb4c9e7b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed42_cuda_0/report.json",
+      "sha256": "87dd332444144e66959ae78158d4539f6ea079599727ee2ab45e187cb029ee0d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed777_cpu/report.json",
+      "sha256": "11daaee1a73cefd4d128606d354afbdca91bc1ec609c7b022ea049c764017a42"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_continuation_seed777_cuda_0/report.json",
+      "sha256": "0a7cde72064b4422cff96619dc39e574c1be46dbc7f6dd071bd08d1d918d83f9"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed123_cpu/report.json",
+      "sha256": "d0dc7b976f598fa322478b4f1d558ab4bd7be615b0f2ee984af8f4f5483796a7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed123_cpu/utterances.csv",
+      "sha256": "9b8c11e60975c1095513f924f3095e2b675c65c72ad3bc618bffcb65948fe5c6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed123_cuda_0/report.json",
+      "sha256": "4ed12fedc38fe7caeaeacb376b4a4e4bf93345f98b33134f4ed359ba60da0d50"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed123_cuda_0/utterances.csv",
+      "sha256": "3342acaa4065abd76b6419c75e06888ac51f16d3e6ba61449eab68927e86924a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2024_cpu/report.json",
+      "sha256": "0a54c9c5b8b33ef05647f6136078e8354b38f4be1c6f464430e87daff2bc48d6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2024_cpu/utterances.csv",
+      "sha256": "536780bc667324d8f6bca954fcadf896f611a1f7ba8343ca0168d0ee7a002451"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2024_cuda_0/report.json",
+      "sha256": "2db62dfc71315cda7142d97b3587f0143c61810c2cd74088d08412139569f9c8"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2024_cuda_0/utterances.csv",
+      "sha256": "09ac46d42bb789961fc8a668ce2899901456509b76c7cd89f15825a7d7c833e9"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2025_cpu/report.json",
+      "sha256": "b0f08ab0d65762c27596407380332ab02dc398732225ce386deefa94b47046f7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2025_cpu/utterances.csv",
+      "sha256": "b1de9bb15c22adcc326865de09a92f417d51efccd26d7e1fbc6d22cfedf837a5"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2025_cuda_0/report.json",
+      "sha256": "d86d2f71d6d45dd4564141b730b5d15460af8ea25096bb01c0bfeb65dbdba744"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed2025_cuda_0/utterances.csv",
+      "sha256": "d642d0ef8b6b2d7b2b2d5102fde758517d04a35200d8a7112b7c292e2914548c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed42_cpu/report.json",
+      "sha256": "933f61377b2188440d09f17208405cd397e98e10da8470ad98af7cacc0046ae1"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed42_cpu/utterances.csv",
+      "sha256": "777eca4e84398d90498dd3cc2c1dbe7a17550f9ea2d4b0382829b327a5a5078f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed42_cuda_0/report.json",
+      "sha256": "913c0d33cc71f34b88935029cc2037ed0bb60ddff781df319a28a688bce42ca2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed42_cuda_0/utterances.csv",
+      "sha256": "e1ae194728a3f3660bbe3e947145af5751187df45023599e3af81f37d370e73e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed777_cpu/report.json",
+      "sha256": "b90b5b1b7edb9f6c05f7dbea7303f4a03c2f04b4430dc6ef287fdbc475777caf"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed777_cpu/utterances.csv",
+      "sha256": "3c92113869111126b40ca0f75e73fc9f89080d94c8b079dfe90ea26d92551524"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed777_cuda_0/report.json",
+      "sha256": "13d0e97fb7634e1cb0cd6c6ac216ef433d4259fdb90f54f02147c19ef561a6f6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_dense_seed777_cuda_0/utterances.csv",
+      "sha256": "746e12e25745bc2ac7904d1ea911d9cabf689bc8b1b00579e44caf9ee04c79eb"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed123_cpu/report.json",
+      "sha256": "45e01b97abffd5fdec0996c26bc93f5422db09f5b0324d871badcfc1413a0536"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed123_cpu/utterances.csv",
+      "sha256": "560a1b06bbae4eb8ff4f30318ae507a0df55e6acad0fcb9ebcfc42a51258c33e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed123_cuda_0/report.json",
+      "sha256": "494593a9dace826afe052e536c2f2eb11303723002188c5cbf5e1141ddf8dc7f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed123_cuda_0/utterances.csv",
+      "sha256": "99bf0e2cea6a072ad08b4cdf88de59766b65d6a1add5421e5517d64b5c943b39"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2024_cpu/report.json",
+      "sha256": "c6b1886b6fadf841d084abddaa7aac1077a5d4f1bbe04089f53271368e04f231"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2024_cpu/utterances.csv",
+      "sha256": "1c448fe3226fd8247fb1fdc131d029215e26dd42bf26ce6558ded43dfc3a520e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2024_cuda_0/report.json",
+      "sha256": "1598b47aaf74ad1e7f91430d5f7d48c7f25916b42933173633155ce13c4ff9d4"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2024_cuda_0/utterances.csv",
+      "sha256": "204c53bed3e4f93ff556ad078441b65d66313cbc1e4d4233e37fce2a1ad1d8ae"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2025_cpu/report.json",
+      "sha256": "286b24402d906d835df24bcb5b00438a6140d1cefbeb287e28eaf138cf62333b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2025_cpu/utterances.csv",
+      "sha256": "774c06605e07e043f56a458c255000e14c0b659b0ce4740f6a035147a0ced4d1"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2025_cuda_0/report.json",
+      "sha256": "5eaeaa4d46f9cd2fb087888316dd8b48e2361d76a4f9d86a65e0541668b3e789"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed2025_cuda_0/utterances.csv",
+      "sha256": "1403f4b2d1ee3e6e39cff49d25b315a868d87439625b5af22d0fb3d796a56d62"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed42_cpu/report.json",
+      "sha256": "1a5fb24ea2ee0518b7a91af6608813619a6e8ee0fd1a7b9a185444431dcfdd96"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed42_cpu/utterances.csv",
+      "sha256": "a9d5fb15a6beb8503667494b8e5812f5aa40fa18e4eeef277a957ceafab163f7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed42_cuda_0/report.json",
+      "sha256": "2ccfa4a5dbef94cd32e7a2e58901192f2dd7c32f4730010cc00a6ff8d89da957"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed42_cuda_0/utterances.csv",
+      "sha256": "0e61c2854545adcc66fe169752abeb9fc8e2f72ef975c84e6c935c82678a438e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed777_cpu/report.json",
+      "sha256": "4f1af39fd2d40a1abdbd9ecc4d9de43963d0f3af5c0070d0bb9bc5a84582db6b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed777_cpu/utterances.csv",
+      "sha256": "8b510591116e6b25751c668ae7b6ff3bb585385ce363b93f946ecf6cdd22035a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed777_cuda_0/report.json",
+      "sha256": "19ad983c410ab4b8b0f35dc4e1ad5f1ddf0343a882eca0f84a45f4ea31d5c7e4"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_final_seed777_cuda_0/utterances.csv",
+      "sha256": "8c4715598d0dc2d40ae6e52d866849027d05c9a12b57b9e462124067371423c2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed123_cpu/report.json",
+      "sha256": "e16222a2e437ab5ce1bfbd41825185418dc6c26b19e0a44c9fa48b2b3bfd4120"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed123_cpu/utterances.csv",
+      "sha256": "3cb8cac42a95c43e61a87d22365d7868d905d5210ec1650a80ea88381cba5d23"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed123_cuda_0/report.json",
+      "sha256": "f435207026bf12d9b936045f84292a0f52a38db8e94398e7b1e0ef4b48fd7754"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed123_cuda_0/utterances.csv",
+      "sha256": "c2dda24cb8788d4ff1eb5c5f47101e3626cbaa123ae64f30800e730951cbb68b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2024_cpu/report.json",
+      "sha256": "5b6f11ed285f5268c269d10089cd726826b182782804b96a32f52ac07b13f7c7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2024_cpu/utterances.csv",
+      "sha256": "0376555283be7f1e25d695a1fbec203befc857efedc5b01b66b7336c3a0490ab"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2024_cuda_0/report.json",
+      "sha256": "4bb5873507b0be6e54407aef8241245f5ebf855990b97a67e2abb103b3e17871"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2024_cuda_0/utterances.csv",
+      "sha256": "e14fdefda7537029fd8714bca6b15757da578943d0c83503c834fb7daddfb7c4"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2025_cpu/report.json",
+      "sha256": "ff5fcbc034b6f1a7c248d2ad9b4e2d4e0b4835a5bab4171547fcb357a39b7f6e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2025_cpu/utterances.csv",
+      "sha256": "2f5d1ff81ebd072481d1effa04d2ecc46384ec28babbcbeeb1352541237b627b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2025_cuda_0/report.json",
+      "sha256": "081020924ca5af0c74eadbb4a06c69856d6824344d2e0b9b2daacaef7eb30847"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed2025_cuda_0/utterances.csv",
+      "sha256": "5c8f8094493f8cf22faa149b964a2a7cf84005dafd879a631ec3654055c0d4ab"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed42_cpu/report.json",
+      "sha256": "ac28325b4f9ab3471f721eca00c479aa573bcdf7b5b3c5ac2b6eb533b64d21ee"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed42_cpu/utterances.csv",
+      "sha256": "a0471374f56922e6bf87787e13e5a56cc9847c6ef974e3ca60b661df30a4feaf"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed42_cuda_0/report.json",
+      "sha256": "2a58d0f48681560df430f35eeb763c7e3b1a02de47c28b91f0b8e13ba15894a3"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed42_cuda_0/utterances.csv",
+      "sha256": "88a6168393a9455c47b1619d013286dbafce587f751ad1d6d224a640eb7c6936"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed777_cpu/report.json",
+      "sha256": "76026f3cb979f842b76b0297f0592f9092ca1bc31f5b2edd58fb6689f852975a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed777_cpu/utterances.csv",
+      "sha256": "43604c3a0444e731ab00e9553211c4e2a2441226d33004a670719a608b420188"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed777_cuda_0/report.json",
+      "sha256": "d67b7f7d3fa10451fcf3393a265ee92d1ffdbdefaeec865fc29c5bc58038e676"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_l1norm_seed777_cuda_0/utterances.csv",
+      "sha256": "00c009413facb35c2f244e036f103b7f3a0455fd03421e17d1ed85fff343b2c6"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed123_cpu/report.json",
+      "sha256": "0ffaca352271ffb0265a02e1ce5dd080deebcf50094149103998cc670957546f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed123_cpu/utterances.csv",
+      "sha256": "710d15c7c6c859b89466d216af50e87413e686b8382fd7c8dd882f1b0f7ae31a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed123_cuda_0/report.json",
+      "sha256": "d206108d24910bae692191c31589dced9cb85a34a5718964dcd0638a122e9643"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed123_cuda_0/utterances.csv",
+      "sha256": "7eb3dc06a1c5138e0ca228cb4ae959c919fc4853833dd74df20080deb7fa983f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2024_cpu/report.json",
+      "sha256": "feea2e79dd4a0d727df6e078c16e5f5b1bb309e4bc9f42805e6eccd4ff09a635"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2024_cpu/utterances.csv",
+      "sha256": "a17489eb55681d7f1e4595c527545c9e60e1a757c884dd039927c70c0ee82f66"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2024_cuda_0/report.json",
+      "sha256": "b88ac707345140eeb2aad0a1152ea77cdc610efb8ed4dd8093126c81467dcca2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2024_cuda_0/utterances.csv",
+      "sha256": "8bcbd6ba2ea06a1164fc57d9ff6aa71232b1d5ffc419662a3e7682018ea2cb5b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2025_cpu/report.json",
+      "sha256": "695e5ea0f437d284188ebd1115ab86d61ebf72d0294fe2dcd57247bbcfb5833c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2025_cpu/utterances.csv",
+      "sha256": "091cb8c98ba1374eb6b95d84c4b6222c5cf3a68eaa9f456636c9209e9f0051c2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2025_cuda_0/report.json",
+      "sha256": "1c7c8467bd1e1b9fb549850f30bf60a651a1f0c51208a651c267475e2aeb30bb"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed2025_cuda_0/utterances.csv",
+      "sha256": "cbe9e973373ca628ce88ac27a2d96d59985e3c63b33c97328f950942d78ef22a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed42_cpu/report.json",
+      "sha256": "1077e9a176c134c4c94c12ad3a332b752cedecd648e58c59baabb85bb963bba1"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed42_cpu/utterances.csv",
+      "sha256": "49c1ca4f9ad3b3a4fe9579f6d537c9a750c49562ec3946dd440809fec325e69c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed42_cuda_0/report.json",
+      "sha256": "d568327c77cf86ec9f3c2e8bcf3d37b8df5a5d896b9ea46f4264fcff727b133e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed42_cuda_0/utterances.csv",
+      "sha256": "40182d45e6961f82eda5fcec5f65256f4404d698bedc11a9795ae72666f3bca1"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed777_cpu/report.json",
+      "sha256": "a5b493cf860cbaef068781b1dbabaa63a3730910c7e2090cf4563cf40f3c1181"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed777_cpu/utterances.csv",
+      "sha256": "256813d0b8973a41ba2dac0aa3e542cec80893f42d981c10f42fe7190d770897"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed777_cuda_0/report.json",
+      "sha256": "2eae82c20fa6bbc98c9bdafada8e4db418d765a4de6b51b2f425ed15d420942e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_seed777_cuda_0/utterances.csv",
+      "sha256": "dfe1a5e42061876218f77b39ca1c101ad01d6413b77de9881531c687415bc96d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed123_cpu/report.json",
+      "sha256": "9215046a32fbe6f4d58aff9ea31570c488b58ee369256606a5d7ed04f404b152"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed123_cpu/utterances.csv",
+      "sha256": "27e8d60a518fa4b5d5efdbfdb5a4cf0ff111f063746de8e80a2ca8a049c425fa"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed123_cuda_0/report.json",
+      "sha256": "a7ca7a56a64fc309af62ec1ac27900dc0a478ddf6d7539a19b00e84013381138"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed123_cuda_0/utterances.csv",
+      "sha256": "0b6e4740abd26f255e6b64e3d03e96acc6df6337ce8555bf720df0280a059c13"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2024_cpu/report.json",
+      "sha256": "eb2c6a2394d4fa270731f9c7bf3ec24d77adebfbbce70ded3b1f4e4951ae5ee2"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2024_cpu/utterances.csv",
+      "sha256": "5366e874df8a65c770f514ad09e7ecb6772d7c7b476856b17517a048c3808516"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2024_cuda_0/report.json",
+      "sha256": "bc6b806a49580bb90030a13dd91b19e981b9f94bba4acf7ded71a34b1b480d0a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2024_cuda_0/utterances.csv",
+      "sha256": "aab8ced82df7397fb862a395957c90b03529f5194cc1db76ba0bbb1d7eb1d528"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2025_cpu/report.json",
+      "sha256": "372fd627bcefda097c222508caabe1a45633098e34e6a467b593be4af29dab14"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2025_cpu/utterances.csv",
+      "sha256": "9b5160a2f1be2d91fbd0f9e712be9a16f164bce93ff0b51d4c3a210da20d331e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2025_cuda_0/report.json",
+      "sha256": "3a1e56c49ca73e015b4b0c6dc8ab2683fbea7b3816b4b613d024562299e2a92e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed2025_cuda_0/utterances.csv",
+      "sha256": "6a3768b6967720ed0ede64779005583661c2592ef72bf964f472e285ad98cf53"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed42_cpu/report.json",
+      "sha256": "563a04769e72d9c3451866c27a968496fd639100d0f2bcb112f48bc9975c2956"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed42_cpu/utterances.csv",
+      "sha256": "ba1c8849cc0852c47a3a8263cc5f4eecbdd28dd6cbb2b8bc90edc656680920bf"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed42_cuda_0/report.json",
+      "sha256": "f8c94b04cd9eee46f2d1d41a726254f1c7e15355c55789eb0235d2f0a95f9600"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed42_cuda_0/utterances.csv",
+      "sha256": "68d31978399f60a3bd4fce418cc6dc899d8f0bf9899744bdf7d21ebae90016ce"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed777_cpu/report.json",
+      "sha256": "f0eb7f3e5bd4c16cc4f9254574a28f82cdbf9f4a437aaa967b58f334e3d055fa"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed777_cpu/utterances.csv",
+      "sha256": "f8ef5dc7daf88f42835c869b5c86686937eaad51037e9f2e002e14d3a6d1ded3"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed777_cuda_0/report.json",
+      "sha256": "03ae3ace643aa92682e00e8e3d61b2e452fb601867f8a827f3f19746e51a2c2e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_global_snip_seed777_cuda_0/utterances.csv",
+      "sha256": "c46ff44e768523c054688caa63d7c7b81f9077bbfcd50b10334fe24607474a13"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed123_cpu/report.json",
+      "sha256": "5ed2d3b71319ae5986ce2554ddca60822e400f333d338fad6fb90892aed2d638"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed123_cuda_0/report.json",
+      "sha256": "5e48caddc3871af08710d6394984e126c827e50e15db79f25b2cbf094521196d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed2024_cpu/report.json",
+      "sha256": "820dbe06c0dba8ab0ef541cf616d3d5aedf2bba400d67f67a6b09ce791db58d4"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed2024_cuda_0/report.json",
+      "sha256": "2b02b4113677cc8398a40559f97e65569291d547b693ea850e395374edbc3d2b"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed2025_cpu/report.json",
+      "sha256": "90bac4bf0a2bc48b7b51aed39ad6b49a4a719022148baea1cec88544e35c4cbb"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed2025_cuda_0/report.json",
+      "sha256": "2daacf97b2a8215743ecec2a2f08ead39347b13f27272519a603a6aa2ce34bdc"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed42_cpu/report.json",
+      "sha256": "5789b5cb7e742f0c17492dc9f7d1353a01145f0417d8bf6787b9cf16d0109f52"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed42_cuda_0/report.json",
+      "sha256": "d9077a4ec12fa069022e173531be719d07721075d698185b26315080e84abfee"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed777_cpu/report.json",
+      "sha256": "f37055f88733fb49e9299840a213275add07f706b43462660802976c5e97b6d7"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_l1norm_seed777_cuda_0/report.json",
+      "sha256": "bbf1416444411eacf50061dba5bfcdf363b046ddd34aee33c470805b69d8f900"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed123_cpu/report.json",
+      "sha256": "2a49ebafcbe0588f007bea457cc3334f3f29ac8e5fd93caa623ae211f5bf1426"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed123_cuda_0/report.json",
+      "sha256": "b6a81470b6867cff35ccb951be2223f191b103682263d276959383a3b6ce4d6e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed2024_cpu/report.json",
+      "sha256": "5b26b9c0f8c401fc1f8236d4512734506b1e7244c32e5e4463da1d73f248e67a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed2024_cuda_0/report.json",
+      "sha256": "416dcf41368a64214326a620336d09eb981015e8332c694882bd32551f2a756a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed2025_cpu/report.json",
+      "sha256": "6cb80b0bbf16585b19a879aa020a88d42dd743f28434dd7300e81ad4ec478f3f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed2025_cuda_0/report.json",
+      "sha256": "18b666936aa7f1dfc24dcbe0564b93718d4a4bd84cd73438efc5954ece57624a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed42_cpu/report.json",
+      "sha256": "58fd4e2eeaff88ee1f174aeb1a2154f897df24717327f03949c3d994f45b9d89"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed42_cuda_0/report.json",
+      "sha256": "20460b11f727e97e4e427e6ed4e5a38e2371f707b6e87a93ad698c3ae9959852"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed777_cpu/report.json",
+      "sha256": "cfb034f40ef38d099eda2443574fadfd0e6ca5f6a6abe69c2112dbb956dea332"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_snip_seed777_cuda_0/report.json",
+      "sha256": "a86b5f4b0d02f02ea07e366d3174ddf264daab6b0ce698114de9e61e3109cfde"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed123_cpu/report.json",
+      "sha256": "e7aed7f64e331afa61a0e9f832d163f1b5e98ab46bd26e63e0376b23590d8767"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed123_cuda_0/report.json",
+      "sha256": "9ffb406c2fe4b1dd472d29c62ec6cca839f0fa7a7396cbad5d7400dff3310df8"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed2024_cpu/report.json",
+      "sha256": "190fd1be4045fd1e44d2b70206e76d44e0db115182366f17df6f5fa7697bb02e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed2024_cuda_0/report.json",
+      "sha256": "260f5e83aa647717e01ee8ccf23a0ae3abc77f3c0f2f6f4f393c28b83fc95a38"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed2025_cpu/report.json",
+      "sha256": "cad1dde0aeab5ee82e2b5113025a29c1b5f03f828a4f25a648da91c073d87a2e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed2025_cuda_0/report.json",
+      "sha256": "fcfa57199a472b1344f6763095ba92f31f47441b3877fe736e2639262330fb68"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed42_cpu/report.json",
+      "sha256": "e72d9c67eb568dd4e62e0e1fe878043d5cd6db0e2cf4f1a34556bc96db3fcfce"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed42_cuda_0/report.json",
+      "sha256": "95da434ec7ec217d9e1a98bb05d1faaf3de929f527da81308164ea757d00237f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed777_cpu/report.json",
+      "sha256": "f8699dad7de6e8526cf28dc827b5db9227963cf3a6706ab9728b0e68714dd89f"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_taylor_seed777_cuda_0/report.json",
+      "sha256": "0f7015265f3049405a1679c71b5849df6b3aca4303fc352438ac72f63b957593"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed123_cpu/report.json",
+      "sha256": "500bcdcb6dd18e40daeb58aae3b57aea9b4084bbd500bd317c26218bfe7f305e"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed123_cuda_0/report.json",
+      "sha256": "91fd01f7dbb8526f34cc7c45867beb6f1db389a48827be3b62de5abc466ec6ed"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed2024_cpu/report.json",
+      "sha256": "a0254e5c8de5dc0f3c76160c5bc23b38ab229d1e04a0da27d54f97b0067e0efc"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed2024_cuda_0/report.json",
+      "sha256": "e6d37aeb6c28ec92870bce550bd3ec2a1edea8d772a6db13d35f2bca5723fb4a"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed2025_cpu/report.json",
+      "sha256": "4d37d8d8e9afdc4502b61db6a74d50714212e9ad749b8f178620fad3d0b6b41d"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed2025_cuda_0/report.json",
+      "sha256": "ae782e5e88487a316373ceea39b3dfe5c253416242bc409531cff5c0cef5a36c"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed42_cpu/report.json",
+      "sha256": "e897895f435f8eb36974cafc11dc32c5a0a6074dded778629e513f7cb93ee926"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed42_cuda_0/report.json",
+      "sha256": "0ca8fc4925eb26527cadcd20f76d4eca7fd3e21a99fb63ed4f95033c68d663c5"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed777_cpu/report.json",
+      "sha256": "e59b37ce94c905bec06bb6943c2586cee1ceaad3521daf6646f02714f75eb143"
+    },
+    {
+      "archive": "AFBP_Benchmarks_20261128_114952.zip",
+      "entry": "n5_uniform_seed777_cuda_0/report.json",
+      "sha256": "c1d1b062f3c0f8c102f70e12aef2b7ca7f9bb79243f7e73558be78cc21583c62"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/05_additional_final_seed777_f0d8d17ff90b7cad/pruning.json",
+      "sha256": "935061b587957f2d67a58e8eaa0a38c8ccc1f0367542094ee1d8130cef5b8bce"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/05_additional_final_seed777_f0d8d17ff90b7cad/configuration.json",
+      "sha256": "bce8416f9d3cb5a75724b20840aad47800413df47cf7a479e088f5032dad315b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/06_additional_global_seed777_4ef6844f5589769f/pruning.json",
+      "sha256": "b86565a173609ad1c396c04f026bcf5a5804f29d3fb96f6d2da1bfd5259d68c3"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/06_additional_global_seed777_4ef6844f5589769f/configuration.json",
+      "sha256": "82f19bb19fda979acefd0411376b483d5a0a9b9a249ac414a117b35954bdbffa"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/08_additional_final_seed2025_4a502561890b14ba/pruning.json",
+      "sha256": "5579e94911824afb1ea9f3f1425b3d859746ca50a2dc17305e4631f0c11a8344"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/08_additional_final_seed2025_4a502561890b14ba/configuration.json",
+      "sha256": "8c60f1b146391b40a415e188c40e4b6c7824074f2e71b8b7fbbbd8b7d7f40107"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/09_additional_global_seed2025_8e17f4f6b0672560/pruning.json",
+      "sha256": "7b593e3899a58f6d799055b787e5c8172dafb03dc5a8bf0a08973c2f16573fdb"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/09_additional_global_seed2025_8e17f4f6b0672560/configuration.json",
+      "sha256": "d59fcc4a2b96aafe505c655cb78751c97a2c7b0acd329ebdf9075f5920ca8990"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/10_uniform_moments_seed42_ee40cd6272a70145/pruning.json",
+      "sha256": "cba699cd750fdd0ef1c1e7024437322cb4a618bab78a73943f1e219eb3fcafd2"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/10_uniform_moments_seed42_ee40cd6272a70145/configuration.json",
+      "sha256": "4b144e68edd61d865a3ee3aa0fb88649abe6164e14422aefec93ae2c8b14cb13"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/11_uniform_moments_seed123_7cd8864c5528fbf0/pruning.json",
+      "sha256": "0ba940ef01ddc6be5fe625dca8ed3d2bf95ce1b91ab1ba883b66618690bb0b2b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/11_uniform_moments_seed123_7cd8864c5528fbf0/configuration.json",
+      "sha256": "f7efc20d8a55d1b1625f1c8559d7d6b1d925f560feb36e878ad8ec9d8001dcaa"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/12_uniform_moments_seed2024_dcfa2248b60bd7d9/pruning.json",
+      "sha256": "af15f1f8c1f2477de91942e53ef524acb11400a035c7c625aa9de4669561d874"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/12_uniform_moments_seed2024_dcfa2248b60bd7d9/configuration.json",
+      "sha256": "209612a74bc2c54aa8ee0da5c3ebf254da2c53ebbbf503c1f00137b996939ca9"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/13_weights_seed123_28a3df3742fb5ea7/pruning.json",
+      "sha256": "d0a0e160aef11637c4c26fa57506034275dfd822f2c8d1cf76e637e2417a6917"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/13_weights_seed123_28a3df3742fb5ea7/configuration.json",
+      "sha256": "e1ba525d931d6b639b5b67f72d74078e7a1357eed0b87750f7164ab8bcab8676"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/14_weights_seed123_48acd307c074cb7d/pruning.json",
+      "sha256": "6de2d7624988b14e264bc0533f3cf2f17d07836875e02d2d708808efecb3c8f3"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/14_weights_seed123_48acd307c074cb7d/configuration.json",
+      "sha256": "4db7c66471dd687f1653767ae4b6839a8de467ea8cd26c5052cbb3ca1ce0d63f"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/15_weights_seed123_a6562002c7129f90/pruning.json",
+      "sha256": "bba0bd439a8719570d7296313bd0d7c075a13898e022d8ecc16ba17e0014366d"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/15_weights_seed123_a6562002c7129f90/configuration.json",
+      "sha256": "1b5553c40a3af5b798a6c1696b819136a65bc9a3b1cb591f5dbc9f9b44bfe087"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/16_floor_seed123_b24e7d35959e8c8e/pruning.json",
+      "sha256": "d23463ee8df8fb4301819d6589fb8d2bff92b2ad9ab2838a1becbdcdb8eee930"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/16_floor_seed123_b24e7d35959e8c8e/configuration.json",
+      "sha256": "c7bf7097eefa1792d4c8a4bacee9a4551985244ad88d616b303145f71684c0b0"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/17_floor_seed123_f606a0eb312d909e/pruning.json",
+      "sha256": "0a4dba4fa9f26ecf30a0ad3c238cebc3430d31eee328e1e4a8c8f414c4a6746e"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/17_floor_seed123_f606a0eb312d909e/configuration.json",
+      "sha256": "6148dec639335e1133175c2180cc0975e71787a001941dd45b4c48442dcb24b4"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/18_budget_seed42_a69140f8674c4b20/pruning.json",
+      "sha256": "b51ec87ed3890fa82c6a2c519aa346de8b8f4d89d052412de9937e37cbdb86bc"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/18_budget_seed42_a69140f8674c4b20/configuration.json",
+      "sha256": "5dd0e62d2270eaf0543dac9639e06c2e5e84073cddacc4dce9e790ff82784080"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/19_budget_seed123_971a8cc5c3776d8a/pruning.json",
+      "sha256": "542ad83f6c04eb78f7b023ebb23149a376d2b7b1644cfaaef6b6f4db8af0f907"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/19_budget_seed123_971a8cc5c3776d8a/configuration.json",
+      "sha256": "66aea4f7c0fb5ed51c57804ca15d17f416042d25e88c3455794c69af0060dd6d"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/20_budget_seed2024_a7c13cd310b01626/pruning.json",
+      "sha256": "7f74fe02e049a5ec15992b564120d4abd24360122ff523128714fc9bc0c4df8d"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/20_budget_seed2024_a7c13cd310b01626/configuration.json",
+      "sha256": "2a1fbc1867bb245bf92061803466211aa4555fd4cfabce2d3f9e6c2a6ca21019"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/21_budget_seed42_9960a2b4a885e1e0/pruning.json",
+      "sha256": "ab2d17182cfe9bbdd9154c5eb9889990a5a850a4ead7ad3c50a70ef6326158af"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/21_budget_seed42_9960a2b4a885e1e0/configuration.json",
+      "sha256": "5e9affcc7821985459e5fd65d333abdf9703f7b62d68de2cb41d8c5cb89602f5"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/22_budget_seed123_ee086e8a5ccfe76f/pruning.json",
+      "sha256": "92ea14f94df028aae5d0000cba4f13cc0cf7d37be99281483c5b67156b5b38bc"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/22_budget_seed123_ee086e8a5ccfe76f/configuration.json",
+      "sha256": "e04624e182eaeb8f83eab07b6f4975620e605ea98873cc73eeb9f7446209bee2"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/23_budget_seed2024_166af844a5342d8a/pruning.json",
+      "sha256": "48f2089eb99ce75fbb11ec9351661ced3409911347550ccf84ea18fa9873bea2"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/23_budget_seed2024_166af844a5342d8a/configuration.json",
+      "sha256": "9a759628400f059efbbe8926d068d46b78fcf831515bdc965b1c620c3c958a4f"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/26_calibration_composition_seed123_bc43b553f80d2c2a/pruning.json",
+      "sha256": "036436814eb3a9a5a1a046f0269d319e5f544bfa5070f8519144671f9222991b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/26_calibration_composition_seed123_bc43b553f80d2c2a/configuration.json",
+      "sha256": "e43bd949f1917b9c078209879c53c7eedb1d6cedbe54b186648ee65f091d2b05"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_default_640_1da89c17fb5efe97/pruning.json",
+      "sha256": "567e7eb920a6e8e6ba79e08d3081238e8f481bfe1ee94a4bb16ca8c8bfe5e49f"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_default_640_1da89c17fb5efe97/configuration.json",
+      "sha256": "90d02f55d4962869c011a194460e1c03d94a191b82295caa6952d2cfd3cf8819"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_large_1280_0b3551ef05c5fbda/pruning.json",
+      "sha256": "39f8be6a0dafa4c78e0ed7cd85ab8be4cc5360feb8e6020520b0bec4c53c5ba0"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_large_1280_0b3551ef05c5fbda/configuration.json",
+      "sha256": "b14f44fe71f56d45cd9e0633ba9a67764f769623c9bea143a9b92f8219ff3145"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_small_160_2bf179370c51b567/pruning.json",
+      "sha256": "4064f28920ece605aa79aac42b6b0a3dcc835f90220923bc9457a782ece25df1"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "historical_training/fresh_calibration_v1/fresh_small_160_2bf179370c51b567/configuration.json",
+      "sha256": "05658143901eb4cd6fc85c1b2f731f5345f96ba54a6250e08f9e09f537ee2bdd"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_afbp_seed2025/pruning.json",
+      "sha256": "3cba679b8e75774f7b06a3652e23ab8dd0ac8c49cd790605c4983f46dc5a96aa"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_afbp_seed2025/configuration.json",
+      "sha256": "74ad193033432acef4fc385ae2d79b82d408dd735e841bf822c2dd7ec2e96d91"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_afbp_seed777/pruning.json",
+      "sha256": "3cba679b8e75774f7b06a3652e23ab8dd0ac8c49cd790605c4983f46dc5a96aa"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_afbp_seed777/configuration.json",
+      "sha256": "6abe991fec601552fa1282b18e40aa9379eb55d34324d4bc3cc2310fa3a5dc5b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_attention_afbp_seed2025/pruning.json",
+      "sha256": "f291578bb2d97c29992bf11e99b34b9ecd9b794067d18933a0df2d895cecf8c7"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_attention_afbp_seed2025/configuration.json",
+      "sha256": "20410a59b1b11545798e30d3c52980c497b7ff98f5b87d454f66cbb9c82d7e44"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_attention_afbp_seed777/pruning.json",
+      "sha256": "38d60d099600922975a9392181e3f0eb8d8bf770c312dd0251f148989bf7a88b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_attention_afbp_seed777/configuration.json",
+      "sha256": "80f18b8188957ae885c0f8986a5ae069a075ad8a595812089ee9c7edd9fe3665"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget20_seed2025/pruning.json",
+      "sha256": "543a7c2a95f5a95a80033080f2803fd26235cdb7a4580bd54ab36c829e34d11d"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget20_seed2025/configuration.json",
+      "sha256": "c9a0d8c9975af32eb5da73a0ceed2379e77922a49d3b817934ce61b4b06e354f"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget20_seed777/pruning.json",
+      "sha256": "6b86f203640e952a2c1ddf706906eefc1dc2e85edc37fc16f5f92abf5c67a580"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget20_seed777/configuration.json",
+      "sha256": "2cb82ff6c0f9433c57e54d0ca8f3ffdf8ac83f234f30512ac8626a426fec164f"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget50_seed2025/pruning.json",
+      "sha256": "70dd02333a4e720684bef9ca70d4e345aa8a8d98b0137e02745aa72607d709ef"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget50_seed2025/configuration.json",
+      "sha256": "b734c519cbfcadfc26ef384c69588841dfa33ca588a507159c0676d66eff56cf"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget50_seed777/pruning.json",
+      "sha256": "85bb3aea2b547687ee72d924c9f3167fb56dc79bb9522872e1da982adb737614"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_budget50_seed777/configuration.json",
+      "sha256": "c543c21505ae03079fe81748ea85787a6d43c6f948525dea9a93baf86fb298e5"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_l1norm_seed2025/pruning.json",
+      "sha256": "e1bde438ca42399ac15a87d4fabe8d656b775f05abac17389ac37e43977a0352"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_l1norm_seed2025/configuration.json",
+      "sha256": "7e0384cb5a62b9a7c54c3b687d27f57d10c83c34dd2e1d6b49f5eccb616b8794"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_l1norm_seed777/pruning.json",
+      "sha256": "0a67c01b7901464bdc6d03aa4dddeb11a8fc06a8eadc430d966c8d9b530a525e"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_l1norm_seed777/configuration.json",
+      "sha256": "cacc875f7680e94da939831512bac207938d5e105388588001c729f30bd94fb5"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_snip_seed2025/pruning.json",
+      "sha256": "a60964dc16cf94a1efb7b2f11b1748d3c75571201017ba4cc3279ef5f3dfef50"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_snip_seed2025/configuration.json",
+      "sha256": "e5266735a4df423c173dde5629b44e03831c36ae6e9adc71e7ab489a3390cb92"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_snip_seed777/pruning.json",
+      "sha256": "a09a9d07aca81da48fa046ffb15d50825e0d0e7b5a488a17958c1066f20380fa"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_global_snip_seed777/configuration.json",
+      "sha256": "9086504513c3fc2e4143d38960f9e95280fce0ec2826bf8fdf2e9e0dbc684ef4"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_l1norm_seed2025/pruning.json",
+      "sha256": "5c0e92a59a58f7acfa88b074f3eadf1296d419cfc9d4eb186b63a34738e3f9b2"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_l1norm_seed2025/configuration.json",
+      "sha256": "25149bd5977081207558c442c36c4b6c2d34dc6e5c952c85e95734528579461b"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_l1norm_seed777/pruning.json",
+      "sha256": "5c0e92a59a58f7acfa88b074f3eadf1296d419cfc9d4eb186b63a34738e3f9b2"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_l1norm_seed777/configuration.json",
+      "sha256": "c77b79d7261975329cf457ed419283dffa86f8ec5280a3f4171e5508680fea33"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_snip_seed2025/pruning.json",
+      "sha256": "7a4037eaf1d61f8479568f95d0d5b90bf672f659b2e6a01ba2c5724868811f2e"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_snip_seed2025/configuration.json",
+      "sha256": "e931dd79163455ac76f5a7e488f1362d793c6bbe51f183a7fa136a03fabb30e9"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_snip_seed777/pruning.json",
+      "sha256": "7a4037eaf1d61f8479568f95d0d5b90bf672f659b2e6a01ba2c5724868811f2e"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_snip_seed777/configuration.json",
+      "sha256": "52d1c43bd41bba907c14a9a02e0197d1b7d622a3330a1d491b975bad7d73139c"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_taylor_seed2025/pruning.json",
+      "sha256": "51771d812b816bef400aeffde38b62c66df6f28bd408fd9fa135f864b654e848"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_taylor_seed2025/configuration.json",
+      "sha256": "bf443925dea86b5231f72de215882c71d56bc1b60176967e0cd670bb55bd3327"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_taylor_seed777/pruning.json",
+      "sha256": "51771d812b816bef400aeffde38b62c66df6f28bd408fd9fa135f864b654e848"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_taylor_seed777/configuration.json",
+      "sha256": "6f27cbdf520979da7bdaa0194b0048450fda5ad93a11a6d6f0f8a2715473b0a8"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_uniform_seed2025/pruning.json",
+      "sha256": "51532b05a97084bf0f7179d5b453a09d3dab120b26bacbff28e1cdae5b3bbbab"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_uniform_seed2025/configuration.json",
+      "sha256": "48ec33a2f2478fcb720a6b0493cee68786a0f6d618aeb6ffbc28ea161cfccba8"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_uniform_seed777/pruning.json",
+      "sha256": "67ed2c78d5bbf6a815ff6ef8144f03085579ae9f30ab86dff390f4a6ff450bdc"
+    },
+    {
+      "archive": "AFBP_Checked_Results_20261128_095705.zip",
+      "entry": "new_results/n5_uniform_seed777/configuration.json",
+      "sha256": "f11df9c94021f10567c84ad7c338c09ad78b83ba720cf6db0b0270833af09d1a"
+    },
+    {
+      "archive": "widths_export.zip",
+      "entry": "all_convolution_widths.csv",
+      "sha256": "d8cd0c6828398515b52dad886c5a12daa7d81df111dfb48e70f27d2c2029e8ab"
+    },
+    {
+      "archive": "widths_export.zip",
+      "entry": "coverage.csv",
+      "sha256": "6a7fd624bcc49a9b2f65fbf279da01ea6ed8bd20fa7f7e42335ad20e66d1b4a4"
+    },
+    {
+      "archive": "widths_export.zip",
+      "entry": "retained_widths.csv",
+      "sha256": "3a596b8dc175efc4eb754c0eefb5567a0d4e037615d5311c0f648d262a23aca1"
+    }
+  ],
+  "validation": {
+    "benchmark_checkpoints": 50,
+    "utterance_medians": 6000,
+    "same_120_utterance_sample": true,
+    "three_repetitions_per_utterance": true,
+    "report_percentiles_recomputed": true,
+    "width_records": 69,
+    "width_rows": 2622,
+    "original_retained_width_sums_verified": true,
+    "afbp_main_width_seeds": [
+      42,
+      123,
+      2024,
+      777,
+      2025
+    ],
+    "missing_afbp_main_width_seeds": [],
+    "main_pruned_model_seed_slots": 60,
+    "missing_main_width_exports": 0,
+    "new_checkpoint_hashes_matched_to_expected_records": 27,
+    "export_file_hashes_verified": true,
+    "export_model_source_matches_release": true
+  },
+  "width_export": {
+    "schema_version": 1,
+    "requested": 27,
+    "exported": 27,
+    "eligible_layers_per_checkpoint": 38,
+    "retained_width_rows": 1026,
+    "tool_sha256": "c00a4072febd0622755a2a253fc0ed7bacae099cd108f427c4df2fb14892a3c5",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.11.0+cu130",
+    "model_source_sha256": "1d3b06dba6b468e5b8cc5694356382c345e6245251a381051ae3c5c590e531a6",
+    "no_training": true,
+    "no_inference": true,
+    "map_location": "cpu"
+  },
+  "bundled_results": [
+    "widths/recorded_layer_widths.csv",
+    "widths/recorded_run_coverage.csv",
+    "widths/afbp_main_retained_widths.csv",
+    "latency/checkpoint_summary.csv"
+  ],
+  "note": "Source-entry hashes document extraction and verification; referenced source archives and per-utterance timing files are not bundled."
+}
